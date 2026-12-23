@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Stephen
 
-<!--
-**OhYeahStephenHere/OhYeahStephenHere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student at Northeastern University interested in Mechanical Engineering, CAD, and Applied Mathematics.
 
-Here are some ideas to get you started:
+## Current Projects
+- Robotic arm development
+- SOLIDWORKS mechanical design projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- SOLIDWORKS
+- MARLAB 
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/stephen-benevento/
+
